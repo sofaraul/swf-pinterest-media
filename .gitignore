@@ -1,0 +1,10 @@
+.DS_Store
+*.csv
+*.json
+*.env
+*.txt
+*.py
+*.pdf
+*.psd
+*.md
+!README.md
